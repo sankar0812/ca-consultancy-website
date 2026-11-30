@@ -15,11 +15,10 @@ export const teamMembers = [
     qualifications: [
       'Chartered Accountant – Associate Member of the Institute of Chartered Accountants of India (ICAI, 2025 – Certificate of Practice held).',
     ],
-    awardsAndAchievements: [
+    credentials: [
       'Conducted a 1-week GST training programme for college professors at Madurai Kamaraj University under the Tamil Nadu Government\'s "Naan Mudhalvan" initiative.',
       'Delivered a technical session on indirect taxes at PwC India to an audience including senior directors and partners.',
-      'Awarded 3rd Best Speaker in the 15-day MCS programme (May 2024); delivered sessions on GST Annual Returns, Income Tax Returns and Accounting Standards for 3 consecutive years.',
-      'Received the "Reconciliation Expert" and "Client Care Champion" awards for quality and client service excellence.',
+      'Speaker at the 15-day MCS programme (May 2024); delivered technical sessions on GST Annual Returns, Income Tax Returns and Accounting Standards for 3 consecutive years.',
       'Certified in Financial Planning & Analysis (FP&A) Masterclass and Financial Modeling & Valuation by CA Monk.',
     ],
   },
@@ -42,10 +41,9 @@ export const teamMembers = [
       'CA Intermediate cleared (ICAI, May 2023) with Exemption in 3 Subjects.',
       'CA Foundation cleared with Distinction (ICAI, Dec 2020).',
     ],
-    awardsAndAchievements: [
+    credentials: [
       'Conducted a 1-week training program on GST at Madurai Kamaraj University for college professors under Tamil Nadu "Naan Mudhalvan" Scheme.',
       'Delivered internal knowledge-sharing sessions on Income Tax and GST at the firm.',
-      'Awarded "Extra Mile Goer" (twice) for hard work, ownership, and timely execution.',
       'Completed Masterclass by CA Monk (15+ Hours).',
       'Prize winner in inter-school Tamil poetry competitions; selected for district-level competition.',
     ],
@@ -73,7 +71,7 @@ export const teamMembers = [
       'CA Inter Group 1 Cleared (ICAI, May 2023).',
       'CA Foundation Cleared (ICAI, May 2022).',
     ],
-    awardsAndAchievements: [
+    credentials: [
       'Core Competencies: Financial Analysis & Problem Solving, Advanced Microsoft Excel & Power Query, ERP Systems & Finalyzer Tool, and MIS Reporting & Multi-entity Consolidation.',
       'Developed Standard Operating Procedures (SOPs) and internal review mechanisms to streamline book-keeping and reporting clarity for accounting teams.',
     ],

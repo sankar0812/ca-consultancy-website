@@ -14,11 +14,10 @@ export default function WhatsAppButton() {
       rel="noopener noreferrer"
       className="whatsapp-float"
       aria-label="Chat with a Chartered Accountant on WhatsApp"
-      title="Chat with us on WhatsApp"
+      title="WhatsApp"
     >
-      <span className="whatsapp-float__pulse" />
       <MessageCircle className="whatsapp-float__icon" size={26} />
-      <span className="whatsapp-float__text">Quick Advisory</span>
+      <span className="whatsapp-float__text">WhatsApp</span>
     </a>
   );
 }

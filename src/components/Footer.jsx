@@ -23,7 +23,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               className="footer__social-btn footer__social-btn--insta"
-              title="Follow us on Instagram"
+              title="Instagram"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -38,7 +38,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               className="footer__social-btn footer__social-btn--linkedin"
-              title="Connect on LinkedIn"
+              title="LinkedIn"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
@@ -75,6 +75,32 @@ export default function Footer() {
           </ul>
         </nav>
 
+        <nav aria-label="Official Portals" className="footer__col">
+          <h2 className="footer__heading">Official Portals</h2>
+          <ul>
+            <li>
+              <a href="https://www.icai.org" target="_blank" rel="noopener noreferrer">
+                ICAI Official
+              </a>
+            </li>
+            <li>
+              <a href="https://www.incometax.gov.in" target="_blank" rel="noopener noreferrer">
+                Income Tax e-Filing
+              </a>
+            </li>
+            <li>
+              <a href="https://www.gst.gov.in" target="_blank" rel="noopener noreferrer">
+                GST Portal
+              </a>
+            </li>
+            <li>
+              <a href="https://www.mca.gov.in" target="_blank" rel="noopener noreferrer">
+                MCA Portal
+              </a>
+            </li>
+          </ul>
+        </nav>
+
         <div className="footer__col">
           <h2 className="footer__heading">Contact</h2>
           <ul className="footer__contact">
@@ -96,13 +122,15 @@ export default function Footer() {
 
       <div className="footer__base">
         <div className="container footer__base-inner">
-          <p>
-            &copy; {currentYear()} {siteConfig.name}. All rights reserved.
-          </p>
-          <p>
-            Website content is general information and not professional advice. Please consult us
-            about your specific circumstances.
-          </p>
+          <div className="footer__disclaimer">
+            <p>
+              <strong>ICAI Compliance Disclaimer:</strong> As per the guidelines issued by the Institute of Chartered Accountants of India (ICAI), Chartered Accountants are not permitted to solicit clients or advertise. This website is meant solely for the purpose of providing general information about the practice and its professional services, and not for the purpose of advertising or soliciting work.
+            </p>
+          </div>
+          <div className="footer__copyright">
+            <p>&copy; {currentYear()} {siteConfig.name}. All rights reserved.</p>
+            <p>Website content is general information and not professional advice.</p>
+          </div>
         </div>
       </div>
     </footer>

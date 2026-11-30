@@ -73,13 +73,13 @@ export default function Team() {
                     </ul>
                   </Reveal>
 
-                  {/* Awards and Achievements */}
+                  {/* Professional Credentials & Training */}
                   <Reveal className="kvk-block" delay={0.3}>
-                    <h3 className="kvk-block__title">Awards and Achievements</h3>
+                    <h3 className="kvk-block__title">Professional Credentials & Training</h3>
                     <ul className="kvk-block__list">
-                      {member.awardsAndAchievements.map((award, awIdx) => (
-                        <li key={awIdx} className="kvk-block__item">
-                          {award}
+                      {(member.credentials || member.awardsAndAchievements || []).map((cred, cIdx) => (
+                        <li key={cIdx} className="kvk-block__item">
+                          {cred}
                         </li>
                       ))}
                     </ul>
