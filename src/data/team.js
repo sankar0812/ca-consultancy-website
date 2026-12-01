@@ -6,7 +6,7 @@ export const teamMembers = [
     image: '/shanmugavel.jpg',
     monogram: 'SG',
     aboutMe:
-      'A practicing Chartered Accountant based in Tenkasi with over 4 years of professional experience in Statutory Audit, Tax Audit, Indirect Taxation and Financial Advisory, including Big 4 experience at Price Waterhouse & Co LLP (PwC India). Experienced in audits of companies, firms and individuals, compliance health checks, internal controls, process automation, and GST / TDS compliance with a focus on accurate, timely reporting.',
+      'A practising Chartered Accountant based in Tenkasi with over 4 years of professional experience in Statutory Audit, Tax Audit, Indirect Taxation and Financial Advisory, including Big 4 experience at Price Waterhouse & Co LLP (PwC India). Experienced in audits of companies, firms and individuals, compliance health checks, internal controls, process automation, and GST / TDS compliance with a focus on accurate, timely reporting.',
     workExperience: [
       'Proprietor at Shanmugavel G, Chartered Accountant (Tenkasi) – Handling Audit, Income Tax, GST compliance and advisory for individuals, firms, companies and MSMEs, including corporate & LLP incorporations and certifications.',
       'Associate – Indirect Taxation at Price Waterhouse & Co LLP (PwC India), Bengaluru – Delivered indirect tax engagements for Fortune 500 companies and multinationals across technology and financial services; performed compliance health checks, risk mitigations, and automated Excel workpapers reducing manual effort by over 75%.',
@@ -26,6 +26,7 @@ export const teamMembers = [
     id: 'makhima',
     name: 'Makhima',
     designation: 'CA Finalist - Audit & Indirect Taxation Specialist',
+    image: '/makhima.jpg',
     monogram: 'MK',
     aboutMe:
       'A dedicated audit and tax professional with extensive experience in Indirect Taxation, GST litigation, multi-location stock audits, and financial analysis. Experienced in managing end-to-end GST compliance for entities with ₹400+ Crore turnover, representing matters before GST authorities, and managing inventory verification for multinational retail chains.',

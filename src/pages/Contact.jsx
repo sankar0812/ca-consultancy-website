@@ -32,9 +32,6 @@ export default function Contact() {
         <div className="container contact__grid">
           <Reveal className="contact__details">
             <h2>Firm details</h2>
-            <p className="placeholder-note">
-              Placeholder details shown below. The firm should replace them with confirmed information.
-            </p>
             <dl>
               <div>
                 <dt><MapPin size={20} aria-hidden="true" /> Address</dt>

@@ -9,7 +9,7 @@ import '../styles/team.css';
 export default function Team() {
   useSeo({
     title: 'Our Team | Shanmugavel G, Chartered Accountant',
-    description: `Meet our team at ${siteConfig.name}. Practicing Chartered Accountants with Big 4 and corporate tax, audit, and compliance experience.`,
+    description: `Meet our team at ${siteConfig.name}. Practising Chartered Accountant with Big 4 and corporate tax, audit, and compliance experience.`,
     keywords:
       'Chartered Accountants Team, CA Shanmugavel G, Makhima, Tax Advisors, Audit Experts',
   });
