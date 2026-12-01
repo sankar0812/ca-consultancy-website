@@ -112,25 +112,25 @@ export const faqs = [
     id: 'faq-fees',
     question: 'How are fees decided?',
     answer:
-      'Fees depend on the scope and complexity of the work. We will discuss the scope with you and confirm the fee in writing before work begins. [Firm to confirm its fee policy.]',
+      'Fees depend on the scope and complexity of the work. We will discuss the scope with you and confirm the fee in writing before work begins.',
   },
   {
     id: 'faq-confidentiality',
     question: 'How is my information kept confidential?',
     answer:
-      'We treat client information as confidential and use it only for the work you have asked us to do. [Firm to add details of its data-handling practices.]',
+      'We treat client information as confidential and use it only for the work you have asked us to do.',
   },
   {
     id: 'faq-remote',
     question: 'Can you work with clients remotely?',
     answer:
-      'Many engagements can be handled by phone, email and shared documents. [Firm to confirm the locations and arrangements it supports.]',
+      'Many engagements can be handled by phone, email and shared documents.',
   },
   {
     id: 'faq-response',
     question: 'How soon will I hear back after sending an enquiry?',
     answer:
-      'We read every enquiry and aim to respond promptly. [Firm to confirm its usual response time.]',
+      'We read every enquiry and aim to respond promptly.',
   },
   {
     id: 'faq-advice',
