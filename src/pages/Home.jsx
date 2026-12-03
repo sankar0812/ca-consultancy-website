@@ -42,7 +42,7 @@ const reasons = [
 
 export default function Home() {
   useSeo({
-    title: 'Chartered Accountants for accounting, tax and compliance',
+    title: 'Shanmugavel G Chartered Accountant | Auditor in Tenkasi',
     description:
       'Accounting, income tax, GST, audit, ROC compliance and business advisory for businesses and individuals. Speak to a chartered accountant today.',
   });
